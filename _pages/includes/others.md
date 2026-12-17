@@ -23,6 +23,7 @@
     - [**OSA**](https://drive.google.com/file/d/13cWzoPDYvSmyj8ZN7q36luCak49iiJnK/view?usp=sharing) Member
     - [**GBD**](https://www.healthdata.org/research-analysis/gbd-publications)  Senior Collaborator
 - Area Chair
+    - [**ACM MM 2027**](https://2027.acmmm.org/)
     - [**ICASSP 2027**](https://2027.ieeeicassp.org/)
 - Technical Program Committee
     - [**ISBI 2027**](https://biomedicalimaging.org/2027/)
