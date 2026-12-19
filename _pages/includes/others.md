@@ -39,7 +39,7 @@
 - Conference Reviewer
     - **AAAI** [27](https://aaai.org/conference/aaai/aaai-27/)
     - **ICASSP** [27](https://2027.ieeeicassp.org/)
-    - **CVPR** [26](https://cvpr.thecvf.com/Conferences/2026) 
+    - **CVPR** [26](https://cvpr.thecvf.com/Conferences/2026) / [27](https://cvpr.thecvf.com/Conferences/2027)
     - **ICLR** [26](https://iclr.cc/) 
     - **IJCAI** [25](https://2025.ijcai.org/) 
     - **NeurIPS** [23](https://nips.cc/)  
