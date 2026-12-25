@@ -1,5 +1,6 @@
 # 🛎 News
 
+- **2026/12** - Serve as PC Member @ [IJCAI 2027](https://2027.ijcai.org/)
 - **2026/12** - Serve as Area Chair @ [ACM MM 2027](https://2027.acmmm.org/)
 - **2026/11** - [Nature](https://www.nature.com/nature) (GBD) IF 56.1 **+1**
 - **2026/11** - [IEEE TGRS](https://www.grss-ieee.org/publications/transactions-on-geoscience-remote-sensing/) **+1**
@@ -14,16 +15,31 @@
 - **2026/05** - [The Lancet Infectious Diseases](https://www.thelancet.com/journals/laninf/home) (GBD) IF 31.0 **+1**
 - **2026/04** - [The Lancet HIV](https://www.thelancet.com/journals/lanhiv/home) (GBD) IF 14.1 **+1**
 - **2026/04** - Serve as Session Chair @ [ISBI 2026](https://biomedicalimaging.org/2026/)
-- **2026/03** - Received the ECEI Excellent Young Researcher Award (若手優秀研究賞).
-- **2026/03** - [The Lancet](https://www.thelancet.com/journals/lancet/home) (GBD) IF 88.5 **+1**
-- **2026/02** - [CVPR 2026](https://cvpr.thecvf.com/) **+1**
-- **2026/02** - Promotion to GBD Senior Collaborator.
-- **2026/02** - Awarded the [RIEC Award 東北大学学生賞](https://www.riec.tohoku.ac.jp/ja/info/riec-award/r7/).
 
 
 <details>
 <summary>Click for More</summary>
 <ul>
+
+<li>
+ <i><strong>2026.03</strong></i>: Received the ECEI Excellent Young Researcher Award (若手優秀研究賞).
+</li>
+
+<li>
+ <i><strong>2026.03</strong></i>: <a href="https://www.thelancet.com/journals/lancet/home" target="_blank">The Lancet</a> (GBD) IF 88.5 <i><strong>+1</strong></i>
+</li>
+
+<li>
+ <i><strong>2026.02</strong></i>: <a href="https://cvpr.thecvf.com/" target="_blank">CVPR 2026</a> <i><strong>+1</strong></i>
+</li>
+
+<li>
+ <i><strong>2026.02</strong></i>: Promotion to GBD Senior Collaborator.
+</li>
+
+<li>
+ <i><strong>2026.02</strong></i>: Awarded the <a href="https://www.riec.tohoku.ac.jp/ja/info/riec-award/r7/" target="_blank">RIEC Award 東北大学学生賞</a>.
+</li>
 
 <li> 
  <i><strong>2026.01</strong></i>: <a href="https://2026.ieeeicassp.org/event/about-conference/" target=" _blank">ICASSP 2026 </a> <i> <strong>Oral +1</strong></i>
